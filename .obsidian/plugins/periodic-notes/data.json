@@ -1,0 +1,69 @@
+{
+  "installedVersion": "1.0.0-beta1",
+  "activeCalendarSet": "Default",
+  "showGettingStartedBanner": true,
+  "hasMigratedDailyNoteSettings": false,
+  "hasMigratedWeeklyNoteSettings": false,
+  "calendarSets": [
+    {
+      "day": {
+        "enabled": true,
+        "format": "YYYY-MM-DD",
+        "folder": "92-Journal",
+        "openAtStartup": false,
+        "templatePath": "90-Templates/Daily.md"
+      },
+      "week": {
+        "enabled": true,
+        "format": "YYYY-[W]ww",
+        "folder": "92-Journal/Weekly",
+        "openAtStartup": false,
+        "templatePath": "90-Templates/Weekly Review.md"
+      },
+      "month": {
+        "enabled": false,
+        "format": "",
+        "folder": "",
+        "openAtStartup": false
+      },
+      "quarter": {
+        "enabled": false,
+        "format": "",
+        "folder": "",
+        "openAtStartup": false
+      },
+      "year": {
+        "enabled": false,
+        "format": "",
+        "folder": "",
+        "openAtStartup": false
+      },
+      "id": "Default",
+      "ctime": "2026-12-09T00:16:17+04:00"
+    }
+  ],
+  "enableTimelineComplication": true,
+  "daily": {
+    "enabled": true,
+    "format": "YYYY-MM-DD",
+    "folder": "92-Journal",
+    "template": "90-Templates/Daily.md"
+  },
+  "weekly": {
+    "enabled": true,
+    "format": "YYYY-[W]ww",
+    "folder": "92-Journal/Weekly",
+    "template": "90-Templates/Weekly Review.md"
+  },
+  "monthly": {
+    "enabled": false
+  },
+  "quarterly": {
+    "enabled": false
+  },
+  "yearly": {
+    "enabled": false
+  },
+  "microdaily": false,
+  "autorun": true
+}

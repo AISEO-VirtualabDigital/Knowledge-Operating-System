@@ -1,0 +1,65 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:30-Areas/SEO",
+      "color": {
+        "a": 1,
+        "rgb": 15286077
+      }
+    },
+    {
+      "query": "path:30-Areas/Automation",
+      "color": {
+        "a": 1,
+        "rgb": 6000367
+      }
+    },
+    {
+      "query": "path:30-Areas/Web-Development",
+      "color": {
+        "a": 1,
+        "rgb": 5025661
+      }
+    },
+    {
+      "query": "path:30-Areas/Cybersecurity",
+      "color": {
+        "a": 1,
+        "rgb": 14701138
+      }
+    },
+    {
+      "query": "path:10-Domains",
+      "color": {
+        "a": 1,
+        "rgb": 8162209
+      }
+    },
+    {
+      "query": "path:90-Templates",
+      "color": {
+        "a": 1,
+        "rgb": 8355711
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.5,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 0.4919337363395087,
+  "close": true
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+<rect width="1280" height="360" fill="#092742"/>
+<circle cx="1120" cy="60" r="180" fill="#D7E600" opacity="0.14"/>
+<circle cx="90" cy="330" r="140" fill="#D7E600" opacity="0.10"/>
+<text x="70" y="140" font-family="Arial,Helvetica,sans-serif" font-size="92" font-weight="700" fill="#FEFFFA">KOS</text>
+<text x="70" y="205" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="600" fill="#D7E600">Knowledge Operating System</text>
+<text x="70" y="262" font-family="Arial,Helvetica,sans-serif" font-size="27" fill="#FEFFFA">Capture → Classify → Connect → Distill → Retrieve → Review</text>
+<text x="70" y="310" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#B9C9D6">An Obsidian vault that compounds — for humans and AI agents.</text>
+</svg>

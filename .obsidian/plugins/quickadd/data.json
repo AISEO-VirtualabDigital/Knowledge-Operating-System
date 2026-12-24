@@ -1,0 +1,611 @@
+{
+  "choices": [
+    {
+      "id": "a1c05e10-4a77-4c2e-9f01-000000000001",
+      "name": "Capture",
+      "type": "Template",
+      "command": true,
+      "templatePath": "90-Templates/Resource.md",
+      "folder": {
+        "enabled": true,
+        "folders": [
+          "40-Resources"
+        ],
+        "chooseWhenCreatingNote": false,
+        "createInSameFolderAsActiveFile": false,
+        "chooseFromSubfolders": false
+      },
+      "fileNameFormat": {
+        "enabled": false,
+        "format": ""
+      },
+      "discoverExistingNotesBeforeCreate": true,
+      "existingNoteAction": {
+        "kind": "open"
+      },
+      "appendLink": false,
+      "copyLinkToClipboard": false,
+      "openFile": true,
+      "fileOpening": {
+        "location": "tab",
+        "direction": "vertical",
+        "mode": "default",
+        "focus": true
+      },
+      "fileExistsBehavior": {
+        "kind": "prompt"
+      }
+    },
+    {
+      "id": "b2d16f21-5b88-4d3f-a012-000000000002",
+      "name": "New Project",
+      "type": "Template",
+      "command": true,
+      "templatePath": "90-Templates/Project.md",
+      "folder": {
+        "enabled": true,
+        "folders": [
+          "20-Projects"
+        ],
+        "chooseWhenCreatingNote": false,
+        "createInSameFolderAsActiveFile": false,
+        "chooseFromSubfolders": false
+      },
+      "fileNameFormat": {
+        "enabled": false,
+        "format": ""
+      },
+      "discoverExistingNotesBeforeCreate": false,
+      "appendLink": false,
+      "copyLinkToClipboard": false,
+      "openFile": true,
+      "fileOpening": {
+        "location": "tab",
+        "direction": "vertical",
+        "mode": "default",
+        "focus": true
+      },
+      "fileExistsBehavior": {
+        "kind": "prompt"
+      }
+    },
+    {
+      "id": "c3e27a32-6c99-4e40-b123-000000000003",
+      "name": "New Playbook",
+      "type": "Template",
+      "command": true,
+      "templatePath": "90-Templates/Playbook.md",
+      "folder": {
+        "enabled": true,
+        "folders": [
+          "30-Areas"
+        ],
+        "chooseWhenCreatingNote": true,
+        "createInSameFolderAsActiveFile": false,
+        "chooseFromSubfolders": true
+      },
+      "fileNameFormat": {
+        "enabled": false,
+        "format": ""
+      },
+      "discoverExistingNotesBeforeCreate": false,
+      "appendLink": false,
+      "copyLinkToClipboard": false,
+      "openFile": true,
+      "fileOpening": {
+        "location": "tab",
+        "direction": "vertical",
+        "mode": "default",
+        "focus": true
+      },
+      "fileExistsBehavior": {
+        "kind": "prompt"
+      }
+    },
+    {
+      "id": "d4f38b43-7daa-4f51-c234-000000000004",
+      "name": "New Technique",
+      "type": "Template",
+      "command": true,
+      "templatePath": "90-Templates/Technique.md",
+      "folder": {
+        "enabled": true,
+        "folders": [
+          "30-Areas"
+        ],
+        "chooseWhenCreatingNote": true,
+        "createInSameFolderAsActiveFile": false,
+        "chooseFromSubfolders": true
+      },
+      "fileNameFormat": {
+        "enabled": false,
+        "format": ""
+      },
+      "discoverExistingNotesBeforeCreate": false,
+      "appendLink": false,
+      "copyLinkToClipboard": false,
+      "openFile": true,
+      "fileOpening": {
+        "location": "tab",
+        "direction": "vertical",
+        "mode": "default",
+        "focus": true
+      },
+      "fileExistsBehavior": {
+        "kind": "prompt"
+      }
+    }
+  ],
+  "inputPrompt": "multi-line",
+  "persistInputPromptDrafts": false,
+  "useSelectionAsCaptureValue": true,
+  "namePastedImagesAfterNoteTitle": false,
+  "searchNestedChoices": true,
+  "templateFolderLauncherRow": "off",
+  "devMode": false,
+  "templateFolderPaths": [
+    "90-Templates"
+  ],
+  "announceUpdates": "major",
+  "version": "2.34.1",
+  "globalVariables": {},
+  "onePageInputEnabled": false,
+  "disableOnlineFeatures": false,
+  "enableUriCallbacks": true,
+  "enableRibbonIcon": true,
+  "showCaptureNotification": true,
+  "showInputCancellationNotification": true,
+  "enableTemplatePropertyTypes": true,
+  "dateAliases": {},
+  "showDateCalendar": true,
+  "ai": {
+    "defaultModel": "Ask me",
+    "defaultSystemPrompt": "As an AI assistant within Obsidian, your primary goal is to help users manage their ideas and knowledge more effectively. Format your responses using Markdown syntax. Please use the [[Obsidian]] link format. You can write aliases for the links by writing [[Obsidian|the alias after the pipe symbol]]. To use mathematical notation, use LaTeX syntax. LaTeX syntax for larger equations should be on separate lines, surrounded with double dollar signs ($$). You can also inline math expressions by wrapping it in $ symbols. For example, use $$w_{ij}^{\\text{new}}:=w_{ij}^{\\text{current}}+\\eta\\cdot\\delta_j\\cdot x_{ij}$$ on a separate line, but you can write \"($\\eta$ = learning rate, $\\delta_j$ = error term, $x_{ij}$ = input)\" inline.",
+    "promptTemplatesFolderPath": "",
+    "showAssistant": true,
+    "providers": [
+      {
+        "id": "openai",
+        "name": "OpenAI",
+        "endpoint": "https://api.openai.com/v1",
+        "kind": "openai",
+        "apiKey": "",
+        "models": [
+          {
+            "name": "gpt-6-sol",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-09-22"
+          },
+          {
+            "name": "gpt-6-luna",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-09-22"
+          },
+          {
+            "name": "gpt-6-astra",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2026-09-04"
+          },
+          {
+            "name": "gpt-5.6-sol",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-07-09"
+          },
+          {
+            "name": "gpt-5.6-luna",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-07-09"
+          },
+          {
+            "name": "gpt-5.6-terra",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-07-09"
+          },
+          {
+            "name": "gpt-5.5",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-04-23"
+          },
+          {
+            "name": "gpt-5.4",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-03-05"
+          },
+          {
+            "name": "gpt-5.4-mini",
+            "maxTokens": 400000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-03-17"
+          },
+          {
+            "name": "gpt-5.4-nano",
+            "maxTokens": 400000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-03-17",
+            "deprecated": true
+          },
+          {
+            "name": "gpt-4.1",
+            "maxTokens": 1047576,
+            "maxOutputTokens": 32768,
+            "supportsTemperature": true,
+            "releaseDate": "2025-04-14",
+            "deprecated": true
+          },
+          {
+            "name": "gpt-4.1-mini",
+            "maxTokens": 1047576,
+            "maxOutputTokens": 32768,
+            "supportsTemperature": true,
+            "releaseDate": "2025-04-14",
+            "deprecated": true
+          },
+          {
+            "name": "gpt-4o",
+            "maxTokens": 128000,
+            "maxOutputTokens": 16384,
+            "supportsTemperature": true,
+            "releaseDate": "2024-05-13",
+            "deprecated": true
+          },
+          {
+            "name": "gpt-4o-mini",
+            "maxTokens": 128000,
+            "maxOutputTokens": 16384,
+            "supportsTemperature": true,
+            "releaseDate": "2024-07-18",
+            "deprecated": true
+          },
+          {
+            "name": "o3",
+            "maxTokens": 200000,
+            "maxOutputTokens": 100000,
+            "supportsTemperature": false,
+            "releaseDate": "2025-04-16",
+            "deprecated": true
+          },
+          {
+            "name": "o4-mini",
+            "maxTokens": 200000,
+            "maxOutputTokens": 100000,
+            "supportsTemperature": false
+          },
+          {
+            "name": "gpt-6.1-sol",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2026-09-29"
+          },
+          {
+            "name": "gpt-6.2-sol-healthcare",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2026-11-24"
+          },
+          {
+            "name": "gpt-6.1-terra",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-10-26"
+          },
+          {
+            "name": "gpt-6.2-astra-healthcare",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2026-11-24"
+          },
+          {
+            "name": "gpt-5.2-pro",
+            "maxTokens": 400000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2025-12-11"
+          },
+          {
+            "name": "gpt-6-astra-healthcare",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2026-11-24"
+          },
+          {
+            "name": "gpt-5.5-pro",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2026-04-23"
+          },
+          {
+            "name": "gpt-6.1-sol-healthcare",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2026-11-24"
+          },
+          {
+            "name": "gpt-5.4-pro",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2026-03-05"
+          },
+          {
+            "name": "gpt-6.2-sol",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2026-11-17"
+          },
+          {
+            "name": "gpt-5.6",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-07-09"
+          },
+          {
+            "name": "gpt-6.2-astra",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2026-11-17"
+          },
+          {
+            "name": "gpt-5.2",
+            "maxTokens": 400000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2025-12-11"
+          }
+        ],
+        "autoSyncModels": true,
+        "modelSource": "modelsDev",
+        "lastModelSync": {
+          "at": 1796760981742
+        }
+      },
+      {
+        "id": "gemini",
+        "name": "Gemini",
+        "endpoint": "https://generativelanguage.googleapis.com",
+        "kind": "gemini",
+        "apiKey": "",
+        "models": [
+          {
+            "name": "gemini-3.8-flash",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-09-02"
+          },
+          {
+            "name": "gemini-3.7-flash",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-08-13",
+            "deprecated": true
+          },
+          {
+            "name": "gemini-3.6-flash",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-07-21"
+          },
+          {
+            "name": "gemini-3.5-flash",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-05-19",
+            "deprecated": true
+          },
+          {
+            "name": "gemini-3.5-flash-lite",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-07-21"
+          },
+          {
+            "name": "gemini-3.1-pro-preview",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-02-19"
+          },
+          {
+            "name": "gemini-3.1-flash-lite",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-05-07",
+            "deprecated": true
+          },
+          {
+            "name": "gemini-3-flash-preview",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2025-12-17"
+          },
+          {
+            "name": "gemini-2.5-pro",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2025-06-17",
+            "deprecated": true
+          },
+          {
+            "name": "gemini-2.5-flash",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2025-06-17",
+            "deprecated": true
+          },
+          {
+            "name": "gemini-2.5-flash-lite",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2025-07-22"
+          },
+          {
+            "name": "gemma-4-31b-it",
+            "maxTokens": 262144,
+            "maxOutputTokens": 32768,
+            "supportsTemperature": true,
+            "releaseDate": "2026-04-02"
+          },
+          {
+            "name": "gemini-flash-latest",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-09-02"
+          },
+          {
+            "name": "gemini-4-hydrogen",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-11-12"
+          },
+          {
+            "name": "gemini-3.1-pro-preview-customtools",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-02-19"
+          },
+          {
+            "name": "gemini-flash-lite-latest",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-07-21"
+          },
+          {
+            "name": "gemini-4-carbon",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 32768,
+            "supportsTemperature": true,
+            "releaseDate": "2026-11-10"
+          },
+          {
+            "name": "lyria-3-clip-preview",
+            "maxTokens": 131072,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-03-25"
+          },
+          {
+            "name": "gemini-3.5-live-translate-preview",
+            "maxTokens": 16384,
+            "maxOutputTokens": 16384,
+            "supportsTemperature": true,
+            "releaseDate": "2026-06-09"
+          },
+          {
+            "name": "lyria-3-pro-preview",
+            "maxTokens": 131072,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-03-25"
+          },
+          {
+            "name": "deep-research-preview-04-2026",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-04-21"
+          },
+          {
+            "name": "gemini-pro-latest",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-02-19"
+          },
+          {
+            "name": "gemini-3.1-flash-live-preview",
+            "maxTokens": 131072,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-03-26"
+          },
+          {
+            "name": "deep-research-max-preview-04-2026",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-04-21"
+          },
+          {
+            "name": "gemini-4-neon",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-11-18"
+          },
+          {
+            "name": "gemma-4-26b-a4b-it",
+            "maxTokens": 262144,
+            "maxOutputTokens": 32768,
+            "supportsTemperature": true,
+            "releaseDate": "2026-04-02"
+          }
+        ],
+        "autoSyncModels": true,
+        "modelSource": "auto",
+        "lastModelSync": {
+          "at": 1796760982167
+        }
+      }
+    ],
+    "confirmToolCalls": "destructive",
+    "lastModelAutoSyncAt": 1796760982167
+  },
+  "migrations": {
+    "useQuickAddTemplateFolder": true,
+    "incrementFileNameSettingMoveToDefaultBehavior": true,
+    "consolidateFileExistsBehavior": true,
+    "repairTemplateFileExistsBehavior": true,
+    "mutualExclusionInsertAfterAndWriteToBottomOfFile": true,
+    "setVersionAfterUpdateModalRelease": true,
+    "addDefaultAIProviders": true,
+    "removeMacroIndirection": true,
+    "migrateFileOpeningSettings": true,
+    "backfillFileOpeningDefaults": true,
+    "setProviderModelDiscoveryMode": true,
+    "migrateProviderApiKeysToSecretStorage": true,
+    "migrateToMultipleTemplateFolders": true,
+    "refreshStaleDefaultModelSeeds": true,
+    "pinAiModelRefs": true
+  }
+}

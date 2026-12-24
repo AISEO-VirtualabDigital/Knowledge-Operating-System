@@ -1,0 +1,14 @@
+{
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "40-Resources",
+  "attachmentFolderPath": "40-Resources/attachments",
+  "useMarkdownLinks": false,
+  "newLinkFormat": "shortest",
+  "showUnsupportedFiles": true,
+  "uriCallbacks": true,
+  "readableLineLength": true,
+  "showFrontmatter": true,
+  "strictLineBreaks": false,
+  "trashOption": "system"
+}
