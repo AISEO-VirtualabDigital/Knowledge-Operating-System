@@ -2,6 +2,16 @@
 
 # KOS — Knowledge Operating System
 
+[![stars](https://img.shields.io/github/stars/AISEO-VirtualabDigital/Knowledge-Operating-System?style=flat-square)](https://github.com/AISEO-VirtualabDigital/Knowledge-Operating-System/stargazers)
+[![forks](https://img.shields.io/github/forks/AISEO-VirtualabDigital/Knowledge-Operating-System?style=flat-square)](https://github.com/AISEO-VirtualabDigital/Knowledge-Operating-System/forks)
+[![last commit](https://img.shields.io/github/last-commit/AISEO-VirtualabDigital/Knowledge-Operating-System?style=flat-square)](https://github.com/AISEO-VirtualabDigital/Knowledge-Operating-System/commits/main)
+[![issues](https://img.shields.io/github/issues/AISEO-VirtualabDigital/Knowledge-Operating-System?style=flat-square)](https://github.com/AISEO-VirtualabDigital/Knowledge-Operating-System/issues)
+[![repo size](https://img.shields.io/github/repo-size/AISEO-VirtualabDigital/Knowledge-Operating-System?style=flat-square)](https://github.com/AISEO-VirtualabDigital/Knowledge-Operating-System)
+[![license](https://img.shields.io/badge/license-AGPL--3.0--only-blue?style=flat-square)](LICENSE)
+[![Obsidian](https://img.shields.io/badge/Obsidian-vault%20template-7C3AED?style=flat-square)](https://obsidian.md)
+[![template](https://img.shields.io/badge/template-blank%20%2F%20ready--to--use-092742?style=flat-square)](#quick-start)
+[![agent-ready](https://img.shields.io/badge/agent--ready-Hermes--style-D7E600?style=flat-square)](#the-hermes-growth-logic)
+
 A blank, ready-to-use **Obsidian vault template** for people who do knowledge
 work with AI agents: SEO, automation, web development, cybersecurity — or any
 domain you map into it.
@@ -143,5 +153,11 @@ Update or remove them via Obsidian's Community Plugins browser as you like.
 
 ## License
 
-Template structure and notes: use freely, adapt to your domains.
-Bundled plugins: see each plugin's upstream license.
+**AGPL-3.0-only.** See [`LICENSE`](LICENSE) for the full text.
+
+Forks are allowed only under the AGPL-3.0 terms — if you modify KOS or
+run a modified version as a network service, you must publish your
+corresponding source code under the same license.
+
+Bundled community plugins under `.obsidian/plugins/` belong to their
+respective authors and keep their upstream licenses.
